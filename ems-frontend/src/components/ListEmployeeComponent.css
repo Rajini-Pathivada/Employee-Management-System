@@ -1,0 +1,78 @@
+/* Container */
+.employee-container {
+    margin-top: 40px;
+}
+
+/* Heading */
+.employee-title {
+    text-align: center;
+    font-weight: bold;
+    color: #0d6efd;
+    margin-bottom: 20px;
+}
+
+/* Add Button */
+.add-btn {
+    float: right;
+    margin-bottom: 15px;
+}
+
+/* Table */
+.employee-table {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Table Header */
+.employee-table thead {
+    background-color: #0d6efd;
+    color: white;
+    text-align: center;
+}
+
+/* Table Body */
+.employee-table tbody td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Zebra Effect */
+.employee-table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* Hover Effect */
+.employee-table tbody tr:hover {
+    background-color: #e9f5ff;
+    transition: 0.3s;
+}
+
+/* Buttons */
+.action-btn {
+    min-width: 80px;
+}
+
+.btn-info {
+    color: white;
+}
+
+.btn-info:hover {
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .employee-table {
+        font-size: 14px;
+    }
+
+    .action-btn {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+
+    .d-flex {
+        flex-direction: column;
+    }
+}

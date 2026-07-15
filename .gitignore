@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+
+# React build
+dist/
+build/
+
+# Eclipse/STS files
+.project
+.classpath
+.settings/
+.metadata/
+ems-backend/.metadata/
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
